@@ -2,7 +2,8 @@
 
 ### Java Backend Developer | Spring Boot | Microservices | Full Stack Engineering
 
-\<p align="left">   \<img src="[https://komarev.com/ghpvc/?username=22520187&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=22520187\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile views" />   \<a href="[https://github.com/22520187?tab=followers](https://github.com/22520187?tab=followers)">     \<img src="[https://img.shields.io/github/followers/22520187?label=Followers&style=flat&color=blue](https://img.shields.io/github/followers/22520187?label=Followers\&style=flat\&color=blue)" alt="GitHub followers" />   \</a> \</p>
+![Profile Views](https://komarev.com/ghpvc/?username=22520187&label=Profile%20Views&color=0e75b6&style=flat)
+[![GitHub followers](https://img.shields.io/github/followers/22520187?label=Followers&style=flat&color=blue)](https://github.com/22520187)
 
 ---
 
@@ -13,72 +14,56 @@ I'm a Software Engineer specializing in **Java Backend Development**, with hands
 - 🎓 Bachelor of Software Engineering at University of Information Technology (UIT).
 - 💼 Former Full Stack Developer at FPT Information System (FPT IS).
 - 🏦 Experienced in enterprise banking applications and backend development.
-- 💻 Interested in Microservices Architecture and Distributed Systems.
-- 🌱 Continuously exploring Cloud Computing, System Design, and Software Engineering best practices.
-
----
+- 💡 Interested in Microservices Architecture, Distributed Systems, and scalable applications.
 
 ## 🛠️ Tech Stack
 
-### Backend Development
+**Backend**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,spring,maven](https://skillicons.dev/icons?i=java,spring,maven)" /> \</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
-### Database & Messaging
+**Database & Messaging**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,redis,kafka](https://skillicons.dev/icons?i=postgres,redis,kafka)" />
-\</p>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 
-### Frontend Development
+**Frontend**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=angular,ts,js,html,css](https://skillicons.dev/icons?i=angular,ts,js,html,css)" /> \</p>
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### DevOps & Tools
+**Tools & DevOps**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=docker,aws,linux,git,github](https://skillicons.dev/icons?i=docker,aws,linux,git,github)" />
-\</p>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
----
+## 📌 Featured Projects
 
-## 💼 Featured Projects
+### [JurisHub](https://github.com/22520187/JurisHub)
 
-### ⚖️ JurisHub – Legal Technology Platform
+A legal community platform featuring legal Q&A, lawyer interaction, and an AI-powered legal chatbot.
 
-A full-stack legal platform designed to connect users with legal knowledge and support.
+**Tech:** Java, Spring Boot, Angular, PostgreSQL, Redis, Python
 
-**Tech Stack:** Java · Spring Boot · Angular · PostgreSQL · Redis · Python
+### [InstagramClone](https://github.com/22520187/InstagramClone)
 
-- Legal community with discussion posts and replies.
-- Lawyer consultation and communication features.
-- AI-powered legal question-answering capabilities.
-- Backend services built with Spring Boot.
+A social media application inspired by Instagram.
 
-🔗 [View Repository](https://github.com/22520187/JurisHub)
-
-### 📸 InstagramClone – Social Networking Application
-
-A personal project focused on implementing social networking features and full-stack application development.
-
-🔗 [View Repository](https://github.com/22520187/InstagramClone)
-
----
+**Tech:** Java, Spring Boot, Angular
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=22520187&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=22520187\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=22520187&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=22520187\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=22520187&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=22520187&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=22520187\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=22520187&layout=compact&theme=tokyonight&hide_border=true)
 
----
+## 📫 Connect With Me
 
-## 🤝 Connect With Me
-
-\<p>   \<a href="[https://www.linkedin.com/in/%C4%91ang-b%C3%B9i-kh%C3%A1nh-889bbb37b/](https://www.linkedin.com/in/%C4%91ang-b%C3%B9i-kh%C3%A1nh-889bbb37b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/22520187](https://github.com/22520187)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a> \</p>
-
----
-
-\<p align="center">
-&#x20; \<i>"Building reliable software, learning continuously, and turning ideas into solutions."\</i>
-\</p>
+- **GitHub:** [22520187](https://github.com/22520187)
+- **LinkedIn:** [Bui Khanh Dang](https://www.linkedin.com/in/%C4%91ang-b%C3%B9i-kh%C3%A1nh-889bbb37b/)
