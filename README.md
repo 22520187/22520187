@@ -57,12 +57,6 @@ A social media application inspired by Instagram.
 
 **Tech:** Java, Spring Boot, Angular
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=22520187&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=22520187&layout=compact&theme=tokyonight&hide_border=true)
-
 ## 📫 Connect With Me
 
 - **GitHub:** [22520187](https://github.com/22520187)
