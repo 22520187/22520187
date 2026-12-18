@@ -51,11 +51,14 @@ A legal community platform featuring legal Q&A, lawyer interaction, and an AI-po
 
 **Tech:** Java, Spring Boot, Angular, PostgreSQL, Redis, Python
 
-### [InstagramClone](https://github.com/22520187/InstagramClone)
+### [RideMate](https://github.com/22520187/RideMate)
 
-A social media application inspired by Instagram.
+A smart carpooling application that matches commuters traveling on similar routes, supporting real-time ride tracking, AI route/matching assistance, payments, and in-app communication.
 
-**Tech:** Java, Spring Boot, Angular
+- **Frontend:** [RideMate](https://github.com/22520187/RideMate)
+- **Backend:** [RideMate Server](https://github.com/phihocnguyen/ridemate-server)
+
+**Tech Stack:** React Native, Spring Boot, PostgreSQL, Python (Flask), Supabase, Google Gemini AI, Stripe, Docker
 
 ## 📫 Connect With Me
 
